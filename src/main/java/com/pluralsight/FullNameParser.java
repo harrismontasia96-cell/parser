@@ -6,20 +6,22 @@ public class FullNameParser {
     public static void main(String[] args) {
         Scanner names = new Scanner(System.in);
 
-        System.out.println(" please Enter your name: ");
+        System.out.println(" please Enter your full name: ");
         System.out.println("first name");
-        String firstName = names.nextLine().trim();
+        String fullName = names.nextLine().trim();
 
-
-        String[] Name = firstName.split(" ");
-
-
+        String[] Name = fullName.split(" ");
         System.out.println(" please Enter last Name: ");
-        System.out.println("last name");
+        System.out.println("last Name");
+
         String lastName = names.nextLine().trim();
 
-
         String[] lastname = lastName.split(" ");
+        System.out.println("firstname: %s \n first name: %s \n last name: ");
+
+
+
+
 
 
 
