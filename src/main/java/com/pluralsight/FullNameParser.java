@@ -7,7 +7,7 @@ public class FullNameParser {
         Scanner names = new Scanner(System.in);
 
         System.out.println(" please Enter your full name: ");
-        System.out.println("first name");
+        System.out.println("first Name");
         String fullName = names.nextLine().trim();
 
         String[] Name = fullName.split(" ");
@@ -17,7 +17,7 @@ public class FullNameParser {
         String lastName = names.nextLine().trim();
 
         String[] lastname = lastName.split(" ");
-        System.out.println("firstname: %s \n first name: %s \n last name: ");
+        System.out.print("firstname" + lastname);
 
 
 
